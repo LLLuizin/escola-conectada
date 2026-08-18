@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área do Aluno | Escola Conectada</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="student-page">
+
+  <div class="grid-bg"></div>
+
+  <header class="nav">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">EC</span>
+
+      <span>
+        ESCOLA<span class="blue"> CONECTADA</span>
+      </span>
+    </a>
+
+    <div class="student-nav">
+
+      <span id="studentEmail"></span>
+
+      <button class="btn ghost" id="logoutBtn">
+        Sair
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <main class="student-main">
+
+    <section class="student-header">
+
+      <div>
+
+        <div class="eyebrow">
+          ÁREA DO ALUNO
+        </div>
+
+        <h1>
+          Olá, <span id="studentName">Aluno</span>.
+        </h1>
+
+        <p>
+          Acompanhe seus cursos e seu progresso na Escola Conectada.
+        </p>
+
+      </div>
+
+      <div class="student-status">
+
+        <div class="status-dot"></div>
+
+        <div>
+          <strong>Conta ativa</strong>
+          <small>Aluno conectado</small>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="student-stats">
+
+      <div class="student-stat">
+
+        <span class="stat-icon">◈</span>
+
+        <div>
+          <strong id="courseCount">0</strong>
+          <small>Cursos matriculados</small>
+        </div>
+
+      </div>
+
+
+      <div class="student-stat">
+
+        <span class="stat-icon">✓</span>
+
+        <div>
+          <strong id="averageProgress">0%</strong>
+          <small>Progresso médio</small>
+        </div>
+
+      </div>
+
+
+      <div class="student-stat">
+
+        <span class="stat-icon">⌁</span>
+
+        <div>
+          <strong>Presencial</strong>
+          <small>Modalidade</small>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="student-courses">
+
+      <div class="student-section-title">
+
+        <div>
+          <div class="eyebrow">
+            MINHA FORMAÇÃO
+          </div>
+
+          <h2>
+            Meus <span>cursos.</span>
+          </h2>
+        </div>
+
+        <a href="index.html#cursos" class="btn glass">
+          Explorar cursos
+        </a>
+
+      </div>
+
+
+      <div id="coursesContainer" class="student-course-grid">
+
+        <div class="loading-card">
+
+          <div class="loader"></div>
+
+          <p>Carregando seus cursos...</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+
+    <div class="brand">
+
+      <span class="brand-mark">
+        EC
+      </span>
+
+      <span>
+        ESCOLA<span class="blue"> CONECTADA</span>
+      </span>
+
+    </div>
+
+    <span>
+      © 2026 Escola Conectada
+    </span>
+
+    <span>
+      Tecnologia • Educação • Futuro
+    </span>
+
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script src="config.js"></script>
+
+  <script src="aluno.js"></script>
+
+</body>
+</html>

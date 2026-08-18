@@ -1,0 +1,365 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#03060c;color:#eef5ff;font-family:Inter,system-ui,sans-serif;overflow-x:hidden}.grid-bg{position:fixed;inset:0;z-index:-3;background-image:linear-gradient(rgba(45,126,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(45,126,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 80%)}body:before{content:"";position:fixed;z-index:-2;inset:-20%;background:radial-gradient(circle at 70% 15%,rgba(0,112,255,.18),transparent 25%),radial-gradient(circle at 10% 55%,rgba(0,57,180,.11),transparent 25%);pointer-events:none}.blue,span{color:#3e9bff}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;border-bottom:1px solid #10223b;background:rgba(3,6,12,.7);backdrop-filter:blur(18px);position:sticky;top:0;z-index:20}.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.08em;font-size:14px}.brand-mark,.modal-logo{display:grid;place-items:center;width:36px;height:36px;border:1px solid #1683ff;border-radius:10px;color:#58adff;box-shadow:0 0 25px #087dff33;font-family:"Space Grotesk"}.nav nav{display:flex;gap:32px}.nav nav a,.nav-actions a{color:#91a5bd;text-decoration:none;font-size:13px}.nav nav a:hover{color:white}.nav-actions{display:flex;gap:10px}.btn{border:1px solid #1b385d;border-radius:10px;background:transparent;color:#dfeaff;padding:11px 18px;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:#328fff}.btn.primary{background:linear-gradient(135deg,#1683ff,#0055db);border-color:#1683ff;box-shadow:0 8px 35px #0077ff2b;color:white}.btn.glass{background:#0b1422aa}.btn.big{padding:14px 22px}.full{width:100%;margin-top:8px}.hero{min-height:690px;padding:90px 8vw 80px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}.eyebrow{color:#5dafff;letter-spacing:.16em;font-weight:800;font-size:11px}.pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:#29a1ff;box-shadow:0 0 15px #1683ff;margin-right:8px}.hero h1{font:700 clamp(52px,7vw,90px)/.95 "Space Grotesk";letter-spacing:-.055em;margin:18px 0 24px}.hero h1 span,h2 span{color:#3196ff}.hero p{max-width:620px;color:#8da0b7;font-size:17px;line-height:1.75}.hero-actions{display:flex;gap:12px;margin:30px 0 45px}.stats{display:flex;gap:50px}.stats strong{display:block;font:700 25px "Space Grotesk"}.stats small{display:block;color:#60748e;margin-top:5px}.hero-visual{min-height:460px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,#087dff33,transparent 65%);filter:blur(5px)}.terminal{position:relative;width:min(540px,90%);border:1px solid #1b416d;background:#06101de8;border-radius:18px;box-shadow:0 30px 100px #0077ff20, inset 0 0 40px #1683ff08;overflow:hidden;z-index:2}.terminal-top{height:43px;border-bottom:1px solid #173251;display:flex;align-items:center;gap:6px;padding:0 14px}.terminal-top span{width:8px;height:8px;border-radius:50%;background:#28445f}.terminal-top b{margin-left:12px;color:#5d7693;font-size:11px;font-weight:500}.terminal pre{padding:26px;margin:0;overflow:auto;color:#a6bad2;font:500 14px/1.9 "SFMono-Regular",Consolas,monospace}.terminal i{color:#4fa7ff;font-style:normal}.terminal em{color:#7ed4b2;font-style:normal}.terminal strong{color:#fff}.float-card{position:absolute;z-index:3;border:1px solid #1b416d;background:#071321e8;backdrop-filter:blur(15px);padding:13px 16px;border-radius:12px;box-shadow:0 20px 60px #0008;color:#47a5ff}.float-card b{color:white;margin-left:5px}.float-card span{display:block;color:#647c97;font-size:10px;margin-top:3px}.c1{top:13%;right:2%}.c2{bottom:12%;left:0}.c3{bottom:5%;right:4%}.image-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 6vw}.image-card{height:170px;position:relative;overflow:hidden;border:1px solid #112944;border-radius:8px;background:#08111d}.image-card img{width:100%;height:100%;object-fit:cover;opacity:.5;transition:.5s}.image-card:hover img{transform:scale(1.08);opacity:.75}.image-card span{position:absolute;left:15px;bottom:14px;font-size:10px;letter-spacing:.15em;color:white;font-weight:800}.section{padding:130px 8vw}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:45px}.section-head h2,.about h2,.pricing h2{font:700 clamp(38px,5vw,62px)/1 "Space Grotesk";letter-spacing:-.045em;margin:13px 0 0}.section-head p{max-width:380px;color:#73869e;line-height:1.7}.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.course{border:1px solid #152b45;background:linear-gradient(180deg,#07111e,#050a12);border-radius:15px;overflow:hidden;transition:.25s}.course:hover{transform:translateY(-5px);border-color:#2167a8;box-shadow:0 20px 50px #0077ff10}.course-img{height:205px;overflow:hidden}.course-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:.5s}.course:hover img{transform:scale(1.05);filter:saturate(1)}.course-body{padding:22px}.tag{font-size:9px;letter-spacing:.13em;color:#4ca7ff;font-weight:800}.course h3{font:600 24px "Space Grotesk";margin:9px 0}.course p{color:#7488a1;line-height:1.6;font-size:13px;min-height:42px}.course-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:1px solid #14283e}.course-bottom strong{font:700 21px "Space Grotesk"}.course-bottom strong span{font:400 11px;color:#667a93}.link-btn{background:none;border:0;color:#5eb0ff;cursor:pointer;font-weight:700}.about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.about-image{height:500px;position:relative;overflow:hidden;border:1px solid #173454;border-radius:18px}.about-image img{width:100%;height:100%;object-fit:cover;opacity:.65}.scan{position:absolute;inset:0;background:linear-gradient(transparent 48%,#2b91ff 50%,transparent 52%);opacity:.13;animation:scan 5s linear infinite}@keyframes scan{from{transform:translateY(-100%)}to{transform:translateY(100%)}}.about-copy p{color:#8295ad;line-height:1.9;max-width:560px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:30px;color:#b7c8dc;font-size:13px}.checks div{border:1px solid #142b45;padding:14px;border-radius:10px;background:#07111c}.pricing{background:linear-gradient(180deg,transparent,#06101b 50%,transparent)}.centered{display:block;text-align:center}.centered .section-head{justify-content:center}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1050px;margin:auto}.plan{position:relative;border:1px solid #17304c;background:#07111de6;padding:32px;border-radius:16px}.plan.popular{border-color:#197ff0;box-shadow:0 0 70px #0077ff13}.popular-badge{position:absolute;right:20px;top:18px;color:#4fa7ff;font-size:9px;font-weight:800;letter-spacing:.12em}.plan h3{font:600 25px "Space Grotesk";margin:0}.plan p{color:#71859d;font-size:13px}.plan>strong{display:block;font:700 42px "Space Grotesk";margin:25px 0}.plan>strong small{font:400 12px;color:#70849b}.plan ul{padding:0;list-style:none;color:#91a3b8;font-size:13px;line-height:2.5;margin-bottom:25px}.plan li:before{content:"✓";color:#3299ff;margin-right:9px}.cta{margin:40px 8vw 100px;border:1px solid #194878;border-radius:20px;padding:55px 65px;background:radial-gradient(circle at 80% 50%,#087dff18,transparent 45%),#07111d;display:flex;justify-content:space-between;align-items:center}.cta h2{font:700 42px "Space Grotesk";margin:10px 0}.cta p{color:#71859d}.modal{position:fixed;inset:0;background:#000b;backdrop-filter:blur(10px);z-index:100;display:grid;place-items:center;padding:20px}.modal.hidden{display:none}.modal-box{position:relative;width:min(430px,100%);background:#07111d;border:1px solid #1c466f;border-radius:18px;padding:35px;box-shadow:0 40px 120px #000}.close{position:absolute;right:18px;top:14px;background:none;border:0;color:#8ca0b8;font-size:28px;cursor:pointer}.modal-logo{margin-bottom:22px}.modal-box h2{font:700 30px "Space Grotesk";margin:10px 0}.modal-box>p{color:#71859d;font-size:13px}.field{margin:17px 0}.field label{display:block;color:#9cb0c8;font-size:11px;font-weight:700;margin-bottom:7px}.field input{width:100%;border:1px solid #1a3653;background:#050c15;color:white;padding:13px;border-radius:9px;outline:none}.field input:focus{border-color:#258df7;box-shadow:0 0 0 3px #1683ff14}.switch{text-align:center;margin-top:20px}.switch button{border:0;background:none;color:#4fa7ff;cursor:pointer;font-weight:700}.auth-message{font-size:12px;line-height:1.5;margin-top:12px;color:#ff8f8f;min-height:18px}.toast{position:fixed;right:25px;bottom:25px;background:#0a1726;border:1px solid #24649b;padding:14px 18px;border-radius:10px;transform:translateY(100px);opacity:0;transition:.3s;z-index:200;font-size:13px}.toast.show{transform:translateY(0);opacity:1}footer{border-top:1px solid #11263d;padding:35px 8vw;display:flex;justify-content:space-between;align-items:center;color:#536a83;font-size:11px}@media(max-width:900px){.nav nav{display:none}.hero{grid-template-columns:1fr;padding-top:55px}.hero-visual{min-height:390px}.courses{grid-template-columns:1fr 1fr}.image-strip{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.cta{flex-direction:column;align-items:flex-start;gap:25px}.section-head{display:block}.section-head p{margin-top:20px}}@media(max-width:600px){.nav{padding:0 20px}.nav-actions .ghost{display:none}.hero{padding:55px 20px}.hero h1{font-size:50px}.stats{gap:20px}.stats small{font-size:9px}.hero-actions{flex-direction:column}.image-strip{padding:0 20px}.section{padding:80px 20px}.courses{grid-template-columns:1fr}.about-image{height:320px}.cta{margin:20px 20px 70px;padding:35px 25px}.cta h2{font-size:32px}footer{padding:30px 20px;gap:15px;flex-wrap:wrap}}
+/* ============================================================
+   ÁREA DO ALUNO
+   ============================================================ */
+
+.student-page {
+  min-height: 100vh;
+}
+
+.student-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.student-nav > span {
+  color: #71859d;
+  font-size: 12px;
+}
+
+.student-main {
+  min-height: calc(100vh - 160px);
+  padding: 70px 8vw 100px;
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.student-header h1 {
+  font: 700 clamp(40px, 5vw, 65px)/1 "Space Grotesk";
+  letter-spacing: -.05em;
+  margin: 15px 0;
+}
+
+.student-header p {
+  color: #7489a2;
+  margin: 0;
+}
+
+.student-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #173452;
+  background: #07111c;
+  padding: 14px 18px;
+  border-radius: 12px;
+  min-width: 170px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  background: #24d98a;
+  border-radius: 50%;
+  box-shadow: 0 0 18px #24d98a;
+}
+
+.student-status strong {
+  display: block;
+  color: #dbe8f6;
+  font-size: 12px;
+}
+
+.student-status small {
+  display: block;
+  color: #5e738d;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.student-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 90px;
+}
+
+.student-stat {
+  border: 1px solid #142c47;
+  background: linear-gradient(
+    145deg,
+    #081523,
+    #050b13
+  );
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  border: 1px solid #1a5d96;
+  background: #087dff12;
+  color: #4ca7ff;
+  font-weight: 800;
+}
+
+.student-stat strong {
+  display: block;
+  color: white;
+  font: 700 22px "Space Grotesk";
+}
+
+.student-stat small {
+  display: block;
+  color: #61758e;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.student-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 35px;
+}
+
+.student-section-title h2 {
+  font: 700 clamp(35px, 4vw, 55px) "Space Grotesk";
+  letter-spacing: -.04em;
+  margin: 12px 0 0;
+}
+
+.student-course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.student-course {
+  border: 1px solid #16314e;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      #087dff0c,
+      transparent 35%
+    ),
+    #07111d;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+.student-course:hover {
+  border-color: #287fc4;
+  transform: translateY(-4px);
+  box-shadow: 0 25px 70px #0077ff12;
+}
+
+.student-course-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 22px 0;
+}
+
+.course-symbol {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #1b5f99;
+  border-radius: 12px;
+  background: #087dff0d;
+  color: #4da9ff;
+  font: 700 16px "Space Grotesk";
+}
+
+.course-status {
+  color: #44c99a;
+  border: 1px solid #1c634e;
+  background: #0a2a22;
+  padding: 6px 10px;
+  border-radius: 100px;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+.student-course-body {
+  padding: 20px 22px 24px;
+}
+
+.course-category {
+  color: #4b9ee9;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  margin-bottom: 7px;
+}
+
+.student-course h3 {
+  font: 600 27px "Space Grotesk";
+  margin: 0 0 25px;
+}
+
+.course-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  padding: 15px 0;
+  border-top: 1px solid #122940;
+  border-bottom: 1px solid #122940;
+}
+
+.course-info span {
+  display: block;
+  color: #536a83;
+  font-size: 8px;
+  letter-spacing: .12em;
+  margin-bottom: 6px;
+}
+
+.course-info strong {
+  display: block;
+  color: #c9d8e8;
+  font-size: 12px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0 8px;
+  color: #6d829b;
+  font-size: 11px;
+}
+
+.progress-header strong {
+  color: #55aaff;
+}
+
+.progress-bar {
+  height: 7px;
+  background: #0d1b2a;
+  border-radius: 100px;
+  overflow: hidden;
+  border: 1px solid #142d47;
+}
+
+.progress-value {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #0055db,
+    #42a7ff
+  );
+  border-radius: inherit;
+  box-shadow: 0 0 15px #1683ff66;
+  transition: width .5s;
+}
+
+.course-access {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.loading-card,
+.empty-card {
+  grid-column: 1 / -1;
+  border: 1px solid #15304c;
+  background: #07111d;
+  border-radius: 16px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.loading-card p,
+.empty-card p {
+  color: #657a93;
+  font-size: 13px;
+}
+
+.empty-card h3 {
+  font: 600 24px "Space Grotesk";
+  margin: 15px 0 5px;
+}
+
+.empty-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #1c65a0;
+  border-radius: 14px;
+  color: #4ca7ff;
+  font-size: 25px;
+}
+
+.loader {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #15314d;
+  border-top-color: #359cff;
+  border-radius: 50%;
+  animation: student-loader .8s linear infinite;
+}
+
+@keyframes student-loader {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 800px) {
+
+  .student-main {
+    padding: 50px 20px 80px;
+  }
+
+  .student-header {
+    display: block;
+  }
+
+  .student-status {
+    margin-top: 25px;
+  }
+
+  .student-stats {
+    grid-template-columns: 1fr;
+    margin-bottom: 60px;
+  }
+
+  .student-course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-section-title {
+    display: block;
+  }
+
+  .student-section-title .btn {
+    display: inline-block;
+    margin-top: 20px;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .student-nav > span {
+    display: none;
+  }
+
+  .course-info {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escola Conectada — formação tecnológica para o futuro.">
+  <title>Escola Conectada | Tecnologia que transforma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header class="nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">EC</span><span>ESCOLA<span class="blue"> CONECTADA</span></span></a>
+    <nav>
+      <a href="#cursos">Cursos</a>
+      <a href="#sobre">A escola</a>
+      <a href="#precos">Preços</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="openLogin">Entrar</button>
+      <button class="btn primary" id="openSignup">Criar conta</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> EDUCAÇÃO • TECNOLOGIA • FUTURO</div>
+        <h1>Aprenda tecnologia.<br><span>Construa o futuro.</span></h1>
+        <p>Formação prática em programação, inteligência artificial, cibersegurança, dados, robótica e design digital.</p>
+        <div class="hero-actions">
+          <a class="btn primary big" href="#cursos">Explorar cursos <span>→</span></a>
+          <button class="btn glass big" id="heroLogin">Acessar área do aluno</button>
+        </div>
+        <div class="stats">
+          <div><strong>06+</strong><small>trilhas tecnológicas</small></div>
+          <div><strong>100%</strong><small>foco prático</small></div>
+          <div><strong>24/7</strong><small>acesso à plataforma</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb"></div>
+        <div class="terminal">
+          <div class="terminal-top"><span></span><span></span><span></span><b>escola-conectada</b></div>
+          <pre><code><i>const</i> futuro = {
+  conhecimento: <em>"ilimitado"</em>,
+  criatividade: <em>true</em>,
+  tecnologia: [<em>"IA"</em>, <em>"WEB"</em>, <em>"DATA"</em>],
+  <strong>próximoPasso</strong>: <em>"agora"</em>
+};
+
+futuro.<strong>executar</strong>();</code></pre>
+        </div>
+        <div class="float-card c1">◈ <b>IA</b><span>Artificial Intelligence</span></div>
+        <div class="float-card c2">⌁ <b>CODE</b><span>Build & create</span></div>
+        <div class="float-card c3">◉ <b>DATA</b><span>Think with data</span></div>
+      </div>
+    </section>
+
+    <section class="image-strip">
+      <div class="image-card"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" alt="Placa eletrônica e tecnologia"><span>HARDWARE</span></div>
+      <div class="image-card"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=85" alt="Código de programação"><span>PROGRAMMING</span></div>
+      <div class="image-card"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85" alt="Servidores e infraestrutura"><span>CLOUD</span></div>
+      <div class="image-card"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85" alt="Computador com visual tecnológico"><span>CYBER</span></div>
+    </section>
+
+    <section class="section" id="cursos">
+      <div class="section-head">
+        <div><div class="eyebrow">TRILHAS DE APRENDIZADO</div><h2>Escolha sua <span>próxima habilidade.</span></h2></div>
+        <p>Conteúdo orientado a projetos, com uma experiência moderna e direta ao ponto.</p>
+      </div>
+      <div class="courses">
+        <article class="course featured">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85" alt="Programação"></div>
+          <div class="course-body"><div class="tag">MAIS PROCURADO</div><h3>Desenvolvimento Web</h3><p>HTML, CSS, JavaScript, APIs e criação de aplicações modernas.</p><div class="course-bottom"><strong>R$ 149<span>/mês</span></strong><button class="link-btn enroll" data-course="Desenvolvimento Web">Ver curso →</button></div></div>
+        </article>
+        <article class="course">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85" alt="Inteligência artificial"></div>
+          <div class="course-body"><div class="tag">NOVA</div><h3>Inteligência Artificial</h3><p>Fundamentos de IA, modelos, automação e aplicações reais.</p><div class="course-bottom"><strong>R$ 179<span>/mês</span></strong><button class="link-btn enroll" data-course="Inteligência Artificial">Ver curso →</button></div></div>
+        </article>
+        <article class="course">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1200&q=85" alt="Cibersegurança"></div>
+          <div class="course-body"><div class="tag">SEGURANÇA</div><h3>Cibersegurança</h3><p>Redes, proteção de sistemas, fundamentos de segurança e defesa.</p><div class="course-bottom"><strong>R$ 169<span>/mês</span></strong><button class="link-btn enroll" data-course="Cibersegurança">Ver curso →</button></div></div>
+        </article>
+        <article class="course">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85" alt="Análise de dados"></div>
+          <div class="course-body"><div class="tag">DATA</div><h3>Data Analytics</h3><p>Dados, dashboards, estatística aplicada e tomada de decisão.</p><div class="course-bottom"><strong>R$ 159<span>/mês</span></strong><button class="link-btn enroll" data-course="Data Analytics">Ver curso →</button></div></div>
+        </article>
+        <article class="course">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=85" alt="Robótica"></div>
+          <div class="course-body"><div class="tag">MAKER</div><h3>Robótica</h3><p>Eletrônica, automação, sensores e desenvolvimento de protótipos.</p><div class="course-bottom"><strong>R$ 139<span>/mês</span></strong><button class="link-btn enroll" data-course="Robótica">Ver curso →</button></div></div>
+        </article>
+        <article class="course">
+          <div class="course-img"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=85" alt="Design digital"></div>
+          <div class="course-body"><div class="tag">CRIATIVIDADE</div><h3>UI/UX Design</h3><p>Interfaces, experiência do usuário, prototipagem e produtos digitais.</p><div class="course-bottom"><strong>R$ 129<span>/mês</span></strong><button class="link-btn enroll" data-course="UI/UX Design">Ver curso →</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1400&q=85" alt="Equipe trabalhando com tecnologia"><div class="scan"></div></div>
+      <div class="about-copy"><div class="eyebrow">ESCOLA CONECTADA</div><h2>Não basta consumir tecnologia.<br><span>Aprenda a criá-la.</span></h2><p>Uma experiência de aprendizagem pensada para transformar curiosidade em habilidade. Você aprende construindo projetos e desenvolvendo repertório técnico.</p><div class="checks"><div>✓ Projetos práticos</div><div>✓ Trilhas por nível</div><div>✓ Área do aluno</div><div>✓ Acompanhamento de progresso</div></div></div>
+    </section>
+
+    <section class="pricing section" id="precos">
+      <div class="section-head centered"><div><div class="eyebrow">PLANOS</div><h2>Invista no seu <span>futuro.</span></h2></div></div>
+      <div class="plans">
+        <div class="plan"><h3>Essencial</h3><p>Para começar.</p><strong>R$ 99<small>/mês</small></strong><ul><li>1 trilha</li><li>Aulas online</li><li>Projetos práticos</li></ul><button class="btn glass enroll" data-course="Plano Essencial">Começar</button></div>
+        <div class="plan popular"><div class="popular-badge">RECOMENDADO</div><h3>Pro</h3><p>Para acelerar.</p><strong>R$ 179<small>/mês</small></strong><ul><li>Até 3 trilhas</li><li>Projetos completos</li><li>Área do aluno</li><li>Certificado</li></ul><button class="btn primary enroll" data-course="Plano Pro">Começar agora</button></div>
+        <div class="plan"><h3>Master</h3><p>Para dominar.</p><strong>R$ 249<small>/mês</small></strong><ul><li>Todas as trilhas</li><li>Projetos avançados</li><li>Mentorias</li><li>Certificado</li></ul><button class="btn glass enroll" data-course="Plano Master">Começar</button></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div><div class="eyebrow">PRÓXIMO PASSO</div><h2>Seu futuro não precisa esperar.</h2><p>Crie sua conta e entre na Escola Conectada.</p></div>
+      <button class="btn primary big" id="ctaSignup">Criar minha conta →</button>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark">EC</span><span>ESCOLA<span class="blue"> CONECTADA</span></span></div><span>© 2026 Escola Conectada</span><span>Tecnologia • Educação • Futuro</span></footer>
+
+  <div class="modal hidden" id="authModal">
+    <div class="modal-box">
+      <button class="close" id="closeModal">×</button>
+      <div class="modal-logo">EC</div>
+      <div class="eyebrow" id="authEyebrow">ÁREA DO ALUNO</div>
+      <h2 id="authTitle">Entrar na plataforma</h2>
+      <p id="authSubtitle">Acesse sua conta para continuar.</p>
+      <form id="authForm">
+        <div class="field" id="nameField"><label>Nome</label><input id="name" type="text" autocomplete="name" placeholder="Seu nome"></div>
+        <div class="field"><label>E-mail</label><input id="email" type="email" autocomplete="email" placeholder="voce@email.com" required></div>
+        <div class="field"><label>Senha</label><input id="password" type="password" autocomplete="current-password" placeholder="••••••••" required minlength="8"></div>
+        <button class="btn primary full" type="submit" id="authSubmit">Entrar</button>
+      </form>
+      <div class="auth-message" id="authMessage"></div>
+      <p class="switch" id="switchText">Ainda não tem conta? <button id="switchMode" type="button">Criar conta</button></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
